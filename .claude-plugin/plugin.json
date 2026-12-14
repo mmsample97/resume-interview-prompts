@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Interviews you for one job, one question at a time, then drafts a one-page resume from confirmed numbers only, in plain words. Never invents experience; the draft stays a draft until you approve it.",
+  "displayName": "Resume Interview Prompts",
+  "documentationUrl": "https://github.com/mmsample97/resume-interview-prompts",
+  "homepage": "https://github.com/mmsample97/resume-interview-prompts",
+  "keywords": [
+    "resume",
+    "cv",
+    "interview",
+    "job-application",
+    "career",
+    "prompts",
+    "one-page-resume"
+  ],
+  "license": "MIT",
+  "name": "m97-resume-interview-prompts",
+  "repository": "https://github.com/mmsample97/resume-interview-prompts",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/resume-interview-prompts#data-handling",
+  "supportUrl": "https://github.com/mmsample97/resume-interview-prompts/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/resume-interview-prompts/blob/main/LICENSE"
+}
